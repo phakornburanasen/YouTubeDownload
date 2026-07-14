@@ -1,0 +1,11 @@
+DOS
+set GOOS=linux
+set GOARCH=amd64
+go build -o Download_YouTube
+
+คำสั่งรัน
+nohup ./Download_YouTube > Download_YouTube.log 2>&1 &
+
+
+Windows = Backgroud Process
+go build -o Download_YouTube.exe
